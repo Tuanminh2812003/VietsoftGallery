@@ -1,0 +1,652 @@
+{
+  "isPreset": true,
+  "objects": {
+    "spawn": {
+      "id": "spawn-1",
+      "type": "spawn",
+      "position": [
+        5.75,
+        0.2,
+        20.25
+      ],
+      "rotation": [
+        -89.99999999999993,
+        1.90833280887811e-14,
+        60.000000000000234
+      ],
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    },
+    "wall": [
+      {
+        "id": "wall-1757902588957",
+        "type": "wall",
+        "position": [
+          0,
+          -0.010000000000000083,
+          14.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.7,
+          1.7,
+          1.7
+        ],
+        "color": "#b6b898",
+        "albedo": "/textures/default/tex_default_alb.jpg",
+        "normal": "/textures/default/tex_default_nor.jpg",
+        "orm": "/textures/default/tex_default_orm.jpg",
+        "children": [],
+        "src": "/models/room1.glb",
+        "hdri": "/textures/room/exr_room1_texture_compressed.webp"
+      },
+      {
+        "id": "wall-1759288817276",
+        "type": "wall",
+        "position": [
+          -3.38,
+          1.5,
+          18.75
+        ],
+        "rotation": [
+          0,
+          90,
+          0
+        ],
+        "scale": [
+          6.71,
+          8.48,
+          0.82
+        ],
+        "color": "#b6b898",
+        "albedo": "/textures/default/tex_default_alb.jpg",
+        "normal": "/textures/default/tex_default_nor.jpg",
+        "orm": "/textures/default/tex_default_orm.jpg",
+        "children": [],
+        "transparent": true
+      },
+      {
+        "id": "wall-1759288906600",
+        "type": "wall",
+        "position": [
+          -3.39,
+          3.4000000000000004,
+          18.75
+        ],
+        "rotation": [
+          0,
+          90,
+          0
+        ],
+        "scale": [
+          8.46,
+          7.21,
+          0.34
+        ],
+        "color": "#b6b898",
+        "albedo": "/textures/default/tex_default_alb.jpg",
+        "normal": "/textures/default/tex_default_nor.jpg",
+        "orm": "/textures/default/tex_default_orm.jpg",
+        "children": [],
+        "transparent": true
+      },
+      {
+        "id": "wall-1759291317368",
+        "type": "wall",
+        "position": [
+          0.92,
+          2.75,
+          3.68
+        ],
+        "rotation": [
+          0,
+          90,
+          0
+        ],
+        "scale": [
+          6.71,
+          8.48,
+          0.82
+        ],
+        "color": "#b6b898",
+        "albedo": "/textures/default/tex_default_alb.jpg",
+        "normal": "/textures/default/tex_default_nor.jpg",
+        "orm": "/textures/default/tex_default_orm.jpg",
+        "children": [],
+        "transparent": true
+      },
+      {
+        "id": "wall-1759291407503",
+        "type": "wall",
+        "position": [
+          0.91,
+          3.4000000000000004,
+          3.68
+        ],
+        "rotation": [
+          0,
+          90,
+          0
+        ],
+        "scale": [
+          8.46,
+          7.21,
+          0.34
+        ],
+        "color": "#b6b898",
+        "albedo": "/textures/default/tex_default_alb.jpg",
+        "normal": "/textures/default/tex_default_nor.jpg",
+        "orm": "/textures/default/tex_default_orm.jpg",
+        "children": [],
+        "transparent": true
+      },
+      {
+        "id": "wall-1759291458290",
+        "type": "wall",
+        "position": [
+          -7.71,
+          2.75,
+          5.42
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          6.71,
+          8.48,
+          0.82
+        ],
+        "color": "#b6b898",
+        "albedo": "/textures/default/tex_default_alb.jpg",
+        "normal": "/textures/default/tex_default_nor.jpg",
+        "orm": "/textures/default/tex_default_orm.jpg",
+        "children": [],
+        "transparent": true
+      },
+      {
+        "id": "wall-1759291533809",
+        "type": "wall",
+        "position": [
+          -7.71,
+          3.4000000000000004,
+          5.43
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          8.46,
+          7.21,
+          0.34
+        ],
+        "color": "#b6b898",
+        "albedo": "/textures/default/tex_default_alb.jpg",
+        "normal": "/textures/default/tex_default_nor.jpg",
+        "orm": "/textures/default/tex_default_orm.jpg",
+        "children": [],
+        "transparent": true
+      },
+      {
+        "id": "wall-1759291997813",
+        "type": "wall",
+        "position": [
+          -11.06,
+          6,
+          32.37
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          12.75,
+          12,
+          1.625
+        ],
+        "color": "#b6b898",
+        "albedo": "/textures/default/tex_default_alb.jpg",
+        "normal": "/textures/default/tex_default_nor.jpg",
+        "orm": "/textures/default/tex_default_orm.jpg",
+        "children": [],
+        "transparent": true
+      },
+      {
+        "id": "wall-1759292177105",
+        "type": "wall",
+        "position": [
+          14.5,
+          6,
+          32.37
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          6,
+          12,
+          1.625
+        ],
+        "color": "#b6b898",
+        "albedo": "/textures/default/tex_default_alb.jpg",
+        "normal": "/textures/default/tex_default_nor.jpg",
+        "orm": "/textures/default/tex_default_orm.jpg",
+        "children": [],
+        "transparent": true
+      },
+      {
+        "id": "wall-1759292267794",
+        "type": "wall",
+        "position": [
+          -17.05,
+          6,
+          10.36
+        ],
+        "rotation": [
+          0,
+          -90,
+          0
+        ],
+        "scale": [
+          44.375,
+          12,
+          1.625
+        ],
+        "color": "#b6b898",
+        "albedo": "/textures/default/tex_default_alb.jpg",
+        "normal": "/textures/default/tex_default_nor.jpg",
+        "orm": "/textures/default/tex_default_orm.jpg",
+        "children": [],
+        "transparent": true
+      },
+      {
+        "id": "wall-1759292380880",
+        "type": "wall",
+        "position": [
+          17.05,
+          6,
+          11
+        ],
+        "rotation": [
+          0,
+          -90,
+          0
+        ],
+        "scale": [
+          44.375,
+          12,
+          1.625
+        ],
+        "color": "#b6b898",
+        "albedo": "/textures/default/tex_default_alb.jpg",
+        "normal": "/textures/default/tex_default_nor.jpg",
+        "orm": "/textures/default/tex_default_orm.jpg",
+        "children": [],
+        "transparent": true
+      },
+      {
+        "id": "wall-1759292487160",
+        "type": "wall",
+        "position": [
+          -0.25,
+          6,
+          -11.82
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          33.25,
+          12,
+          1.625
+        ],
+        "color": "#b6b898",
+        "albedo": "/textures/default/tex_default_alb.jpg",
+        "normal": "/textures/default/tex_default_nor.jpg",
+        "orm": "/textures/default/tex_default_orm.jpg",
+        "children": [],
+        "transparent": true
+      },
+      {
+        "id": "wall-1759292585016",
+        "type": "wall",
+        "position": [
+          -4.82,
+          1.5,
+          36.69
+        ],
+        "rotation": [
+          0,
+          -90,
+          0
+        ],
+        "scale": [
+          7.090000000000001,
+          20.910000000000004,
+          0.335
+        ],
+        "color": "#b6b898",
+        "albedo": "/textures/default/tex_default_alb.jpg",
+        "normal": "/textures/default/tex_default_nor.jpg",
+        "orm": "/textures/default/tex_default_orm.jpg",
+        "children": [],
+        "transparent": true
+      },
+      {
+        "id": "wall-1759292704015",
+        "type": "wall",
+        "position": [
+          16.84,
+          1.5,
+          36.74
+        ],
+        "rotation": [
+          0,
+          -90,
+          0
+        ],
+        "scale": [
+          7.090000000000001,
+          20.910000000000004,
+          0.35500000000000004
+        ],
+        "color": "#b6b898",
+        "albedo": "/textures/default/tex_default_alb.jpg",
+        "normal": "/textures/default/tex_default_nor.jpg",
+        "orm": "/textures/default/tex_default_orm.jpg",
+        "children": [],
+        "transparent": true
+      },
+      {
+        "id": "wall-1759292758056",
+        "type": "wall",
+        "position": [
+          6,
+          1.4800000000000004,
+          40.02
+        ],
+        "rotation": [
+          0,
+          -3.81666561775622e-14,
+          0
+        ],
+        "scale": [
+          22.375,
+          20.910000000000004,
+          0.375
+        ],
+        "color": "#b6b898",
+        "albedo": "/textures/default/tex_default_alb.jpg",
+        "normal": "/textures/default/tex_default_nor.jpg",
+        "orm": "/textures/default/tex_default_orm.jpg",
+        "children": [],
+        "transparent": true
+      },
+      {
+        "id": "wall-1759292813756",
+        "type": "wall",
+        "position": [
+          -0.24,
+          11.75,
+          13.5
+        ],
+        "rotation": [
+          -89.99999999999999,
+          0,
+          0
+        ],
+        "scale": [
+          34.625,
+          52.75,
+          -0.1499999999999999
+        ],
+        "color": "#b6b898",
+        "albedo": "/textures/default/tex_default_alb.jpg",
+        "normal": "/textures/default/tex_default_nor.jpg",
+        "orm": "/textures/default/tex_default_orm.jpg",
+        "children": [],
+        "transparent": true
+      }
+    ],
+    "image": [
+      {
+        "id": "image-1759286867749",
+        "type": "image",
+        "position": [
+          -9.517490832010905,
+          1.872685723551147,
+          -2.492992824032166
+        ],
+        "rotation": [
+          0,
+          90,
+          0
+        ],
+        "src": "https://nsumwobjesbawigigfwy.supabase.co/storage/v1/object/public/media/03-11-2025/05346519-9fc2-409d-92e6-badbd986762b/d9991373-50f2-4db0-afb7-91b1cc13a2d7.jpg",
+        "alt": "2",
+        "title": "2",
+        "scale": [
+          4.625,
+          4.625,
+          1
+        ],
+        "parent": "wall-1757902588957",
+        "imageFrameId": "imageFrame-1",
+        "frameColor": "white",
+        "tourMarkerId": "tourmarker-image-1759286867749",
+        "description": "2"
+      },
+      {
+        "id": "image-1761114407653",
+        "type": "image",
+        "src": "https://nsumwobjesbawigigfwy.supabase.co/storage/v1/object/public/media/03-11-2025/05346519-9fc2-409d-92e6-badbd986762b/9cf2bb13-e486-4991-aca5-a11950ee96a3.jpg",
+        "alt": "3",
+        "title": "3",
+        "position": [
+          -4.548179881328658,
+          1.947447168906269,
+          -5.056771770361532
+        ],
+        "rotation": [
+          0,
+          -0.000011739746433277,
+          0
+        ],
+        "scale": [
+          3.625,
+          3.625,
+          1
+        ],
+        "parent": "wall-1757902588957",
+        "imageFrameId": "imageFrame-1",
+        "frameColor": "white",
+        "tourMarkerId": "tourmarker-image-1761114407653",
+        "description": "3"
+      },
+      {
+        "id": "image-1761114433565",
+        "type": "image",
+        "src": "https://nsumwobjesbawigigfwy.supabase.co/storage/v1/object/public/media/03-11-2025/05346519-9fc2-409d-92e6-badbd986762b/97260ca5-7f8e-43eb-a4ef-8957468e42c7.jpg",
+        "alt": "4",
+        "title": "4",
+        "position": [
+          -1.7155902282804931,
+          1.948846204601114,
+          2.492550824677611
+        ],
+        "rotation": [
+          0,
+          90,
+          0
+        ],
+        "scale": [
+          3.875,
+          3.875,
+          1
+        ],
+        "parent": "wall-1757902588957",
+        "imageFrameId": "imageFrame-1",
+        "frameColor": "white",
+        "description": "4"
+      }
+    ],
+    "light": [
+      {
+        "id": "spotLight-1762144243822",
+        "type": "spotLight",
+        "position": [
+          -11.179734414418537,
+          3.381752232770051,
+          18.71173773687709
+        ],
+        "rotation": [
+          0,
+          90,
+          0
+        ],
+        "intensity": 150,
+        "color": "#ffffff",
+        "angle": 45.87994313467121,
+        "penumbra": 0.5,
+        "imageParent": "image-1759285764318"
+      },
+      {
+        "id": "spotLight-1762145749665",
+        "type": "spotLight",
+        "position": [
+          -11.179734414418537,
+          3.254564428210641,
+          27.650534844156688
+        ],
+        "rotation": [
+          0,
+          90,
+          0
+        ],
+        "intensity": 150,
+        "color": "#ffffff",
+        "angle": 43.31385665828306,
+        "penumbra": 0.5,
+        "imageParent": "image-1759285429392"
+      }
+    ],
+    "tourMarkers": [
+      {
+        "id": "tourmarker-camera-marker-1761551618848",
+        "itemId": "camera-marker-1761551618848",
+        "type": "camera",
+        "index": 0,
+        "position": [
+          -7.204372501521123,
+          2.6,
+          16
+        ],
+        "rotation": [
+          0,
+          -14.999999999999998,
+          0
+        ],
+        "duration": 5000,
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "audio": "https://nsumwobjesbawigigfwy.supabase.co/storage/v1/object/public/audio/11-11-2025/05346519-9fc2-409d-92e6-badbd986762b/7c0b24bf-81a2-4676-98c4-fbfd26cd11e6.mp3"
+      },
+      {
+        "id": "tourmarker-image-1759286867749",
+        "imageId": "image-1759286867749",
+        "type": "image",
+        "audio": "https://nsumwobjesbawigigfwy.supabase.co/storage/v1/object/public/audio/11-11-2025/05346519-9fc2-409d-92e6-badbd986762b/9df30b63-1a02-4f91-84e5-88cfc7c2ec8c.mp3",
+        "index": 1,
+        "position": [
+          -14.179734414418537,
+          2.6,
+          10.261912199145318
+        ]
+      },
+      {
+        "id": "tourmarker-camera-marker-1762419740772",
+        "itemId": "camera-marker-1762419740772",
+        "type": "camera",
+        "index": 2,
+        "position": [
+          -4.787959594666254,
+          2.6,
+          24.98794969965538
+        ],
+        "rotation": [
+          -0.7263358237324857,
+          66.76985063993108,
+          0.6674558282043672
+        ],
+        "duration": 5000,
+        "audio": "https://nsumwobjesbawigigfwy.supabase.co/storage/v1/object/public/audio/11-11-2025/05346519-9fc2-409d-92e6-badbd986762b/cd7cacdc-7a2b-41ce-bfce-25c76874a937.mp3"
+      },
+      {
+        "id": "tourmarker-image-1759285429392",
+        "imageId": "image-1759285429392",
+        "type": "image",
+        "index": 3,
+        "position": [
+          -9,
+          3.854564428210641,
+          27.25
+        ],
+        "duration": 5000,
+        "rotation": [
+          -25.877630722736946,
+          -9.07509187376112,
+          -4.375341612599892
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "audio": "https://nsumwobjesbawigigfwy.supabase.co/storage/v1/object/public/audio/11-11-2025/05346519-9fc2-409d-92e6-badbd986762b/9df30b63-1a02-4f91-84e5-88cfc7c2ec8c.mp3"
+      },
+      {
+        "id": "tourmarker-image-1761114433565",
+        "imageId": "image-1761114433565",
+        "type": "image",
+        "index": 4,
+        "position": [
+          -0.9165033880768383,
+          2.6,
+          18.73733640195194
+        ]
+      }
+    ]
+  },
+  "imageFrameList": [
+    {
+      "id": "imageFrame-1"
+    },
+    {
+      "id": "imageFrame-2"
+    },
+    {
+      "id": "imageFrame-3"
+    },
+    {
+      "id": "imageFrame-4"
+    }
+  ]
+}

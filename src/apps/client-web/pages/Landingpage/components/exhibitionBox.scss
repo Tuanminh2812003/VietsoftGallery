@@ -1,0 +1,103 @@
+.exhibitionBox{
+    min-height: 340px;
+    border: 1px #808080 solid;
+    padding: 6px;
+    position: relative;
+    margin-bottom: 24px;
+
+    &__image{
+        height: 60%;
+        width: 100%;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+    }
+
+    &__image2{
+        height: 60%;
+        width: 100%;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: contain;
+        background-color: white;
+    }
+
+    &__text{
+        height: 40%;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+
+        &__author{
+            font-size: 16px;
+            margin-top: 4px;
+            color: #808080;
+        }
+    }
+
+    &__button{
+        border: #808080 1px solid;
+        padding: 6px 24px;
+        position: absolute;
+        bottom: -16px;        // nằm dưới cùng
+        left: 50%;           // căn giữa theo chiều ngang
+        transform: translateX(-50%); // chỉnh đúng giữa
+        cursor: pointer;
+        background: white;
+
+        transition: 0.2s;
+        
+        &:hover {
+            background: #f0f0f0;
+        }
+    }
+
+    &__button1{
+        border: #808080 1px solid;
+        padding: 6px 24px;
+        position: absolute;
+        bottom: -16px;        // nằm dưới cùng
+        left: 2%;           // căn giữa theo chiều ngang
+        cursor: pointer;
+        background: white;
+
+        transition: 0.2s;
+        
+        &:hover {
+            background: #f0f0f0;
+        }
+    }
+
+    &__button2{
+        border: #808080 1px solid;
+        padding: 6px 24px;
+        position: absolute;
+        bottom: -16px;        // nằm dưới cùng
+        right: 2%;           // căn giữa theo chiều ngang
+        cursor: pointer;
+        background: white;
+
+        transition: 0.2s;
+        
+        &:hover {
+            background: #f0f0f0;
+        }
+    }
+
+    &__back{
+        width: 100%;
+        height: 40px;
+        position: absolute;
+        bottom: 0px;
+        left: 0px;
+        padding: 0px 6px;
+        
+        &__inner{
+            background-color: #F5F5F5;
+            width: 100%;
+            height: 100%;
+        }
+    }
+}

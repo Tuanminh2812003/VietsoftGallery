@@ -1,0 +1,219 @@
+$Color-title: rgb(205, 81, 81);
+$Color-text: #515151;
+
+.backModal{
+    position: fixed;
+    inset: 0;             
+    width: 100vw;         
+    height: 100vh;     
+    background-color: rgb(44, 44, 44);
+    opacity: 0.5;
+    z-index: 9998;       
+}
+
+.innerModal{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    padding: 48px;
+    z-index: 9999;
+    animation: slideInWeb 0.8s ease-in-out forwards;
+    box-sizing: border-box;
+    max-height: 90vh;
+    overflow: hidden;        
+    width: 600px;
+    max-width: 90vw;
+
+    &--buttonClose{
+        position: absolute;
+        right: 0px;
+        top: 0px;
+        cursor: pointer;
+        background-color: rgb(205, 81, 81);
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 15px;
+    }
+    &--buttonClose:hover{
+        color: black;
+    }
+    &--content{
+        width: 100%;
+        box-sizing: border-box;
+
+        max-height: calc(90vh - 96px); 
+        overflow-y: auto;
+        overflow-x: hidden;
+
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;    
+        justify-content: flex-start;
+        font-size: 16px;       
+    }
+}
+
+.modalRegister{
+    &__title{
+        font-size: 24px;
+        color: $Color-title;
+        width: 100%;
+    }
+
+    &__form{
+        display: flex;
+        flex-direction: column;
+        margin-top: 24px;
+        width: 100%;
+
+        &__label{
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+        &__input{
+            font-size: 17px;
+            margin-bottom: 24px;
+            width: 100%;
+            background-color: #EDEDED;
+            padding: 12px;
+            border: 0px;
+        }
+        &__button{
+            background-color: $Color-title;
+            color: white;
+            border-radius: 100px;
+            padding: 4px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid $Color-title;
+
+            &:hover{
+                background-color: white;
+                color: $Color-title;
+            }
+        }
+        &__memory{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            margin-bottom: 24px;
+
+            &__save{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                label{
+                    margin-left: 12px;
+                    font-size: 17px;
+                    color: #969696;
+
+                    &:hover{
+                        color: $Color-title;
+                    }
+                }
+            }
+            &__forget{
+                font-size: 17px;
+                cursor: pointer;
+                color: #969696;
+
+                &:hover{
+                    color: $Color-title;
+                }
+            }
+        }
+        &__Userforget{
+            display: flex;
+            width: 100%;
+            align-items: center;
+            justify-content: end;
+            color: #969696;
+            font-size: 17px;
+            margin-bottom: 24px;
+        }
+        &__Userbutton{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+
+            &__close{
+                display: flex;
+                align-items: center;
+                padding: 4px 16px;
+                font-size: 16px;
+                border-radius: 100px;
+                border: 2px $Color-title solid;
+                color: $Color-title;
+            }
+            button{
+                display: flex;
+                align-items: center;
+                padding: 4px 16px;
+                font-size: 16px;
+                border-radius: 100px;
+                border: 2px $Color-title solid;
+                color: white;
+                background-color: $Color-title;
+            }
+        }
+    }
+    &__oath{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        margin: 20px 0px;
+
+        &__text{
+            font-size: 17px;
+            color: $Color-title;
+        }
+        &__logo{
+            display: flex;
+
+            &__item{
+                margin-left: 24px;
+            }
+        }
+    }
+    &__have{
+        color: #969696;
+        font-size: 17px;
+        margin-bottom: 12px;
+    }
+    &__login{
+        color: $Color-title;
+        background-color: white;
+        border-radius: 100px;
+        padding: 4px 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 2px solid $Color-title;
+        cursor: pointer;
+
+        &:hover{
+            background-color: $Color-title;
+            color: white;
+        }
+    }
+}
+
+@keyframes slideInWeb {
+    from {
+        top: -100%; /* Modal ẩn bên trên màn hình */
+        opacity: 0; /* Modal ban đầu không hiển thị */
+    }
+    to {
+        top: 50%; /* Hiển thị modal ở giữa màn hình */
+        opacity: 1; /* Hiển thị modal với opacity đầy đủ */
+    }
+}
